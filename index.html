@@ -619,7 +619,7 @@ html[lang="th"] .hero h1 .line:first-child b:nth-of-type(2){background:none;colo
     </div>
     <div class="nav-right">
       <button type="button" class="kbtn" id="kopen" aria-haspopup="dialog" aria-label="Quick jump"><span data-i="k.btn">Jump to</span><kbd id="kkey">K</kbd></button>
-      <a class="btn btn-ghost nav-cv" href="resume.pdf" download data-i="nav.cv">Resume</a>
+      <a class="btn btn-ghost nav-cv" href="resume.pdf?v=2" target="_blank" rel="noopener" data-i="nav.cv">Resume</a>
       <div class="lang" role="group" aria-label="Language / ภาษา">
         <button type="button" data-lang="en" aria-pressed="true">EN</button>
         <button type="button" data-lang="th" aria-pressed="false">ไทย</button>
@@ -1754,7 +1754,7 @@ Margin %   = DIVIDE ( [Revenue] - SUM ( Sales[Cost] ), [Revenue] )</pre></detail
     if (!i) { return; }
     kBox.hidden = true;
     if (i.act === 'lang') { setLang(lang === 'th' ? 'en' : 'th'); return; }
-    if (i.act === 'cv') { window.location.href = 'resume.pdf'; return; }
+    if (i.act === 'cv') { window.open('resume.pdf?v=2', '_blank'); return; }
     if (i.tab) { var b = document.querySelector('[' + i.tab + '="' + i.val + '"]'); if (b) { b.click(); } }
     var t = document.getElementById(i.go); if (t) { t.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'start'}); }
   }
